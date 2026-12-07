@@ -11,8 +11,18 @@ body[data-slug="index"] article > p:has(> img:only-child) {
   }
 }
 
-// captions: the line right after the home picture, and after the portfolio row
+// videos sit flush on their caption line
+article > p:has(> video:only-child) {
+  margin-bottom: 0;
+
+  & > video {
+    display: block;
+  }
+}
+
+// captions: the line right after the home picture, a video, or the portfolio row
 body[data-slug="index"] article > p:has(> img:only-child) + p,
+article > p:has(> video:only-child) + p,
 article .pf-row + p {
   margin-top: 0.3rem;
   font-size: 1.05rem;
@@ -62,9 +72,11 @@ article .biblio {
 }
 
 article .biblio {
+  // one line per work; the full reference shows on hover (title attribute)
   & p:not(.biblio-head) {
-    padding-left: 1.2rem;
-    text-indent: -1.2rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   & .biblio-head {
