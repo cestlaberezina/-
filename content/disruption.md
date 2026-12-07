@@ -1,1 +1,1 @@
-[[gap]] [[catastroph]]
+[[gap]] [[catastroph|catastrophe]]

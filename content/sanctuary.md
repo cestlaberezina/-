@@ -1,1 +1,1 @@
-[[isolation]] [[burial]] [[grave]] [[sacred]] [[delir]] 
+[[isolation]] [[burial]] [[grave]] [[sacred]] [[delir|delirium]] 

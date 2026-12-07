@@ -1,4 +1,7 @@
+---
+title: discourse
+---
 - [[language]]
 - [[social]]
 - social structures
-- [[politic]]
+- [[politic|politics]]

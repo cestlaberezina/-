@@ -1,3 +1,3 @@
-[[potential]] [[fill]] [[fem]] 
+[[potential]] [[fill]] [[fem|feminine]] 
 not [[castration]] 
-[[chao]] [[natur]] 
+[[chao|chaos]] [[natur|nature]] 

@@ -1,3 +1,6 @@
+---
+title: nature
+---
 [[essence]]
 [[matter]]
 [[sacred]]

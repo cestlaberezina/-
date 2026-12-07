@@ -2,6 +2,6 @@
 
 Shot at a water purification facility in the Delta de l’Ebre, the series documents the body moving amid steel and reeds, negotiating the tension between function and failure. Water, intended to cleanse, reflects delay and corrosion, while the images trace the accumulation of environmental and temporal pressures. The work situates the body within a landscape marked by human and systemic strain. 2024, Spain
 
-[[water]] [[pur]] [[confess]] [[body]] [[contradict]][[function]] [[fail]] [[fatigue]] [[deep]] [[bitter]] [[delay]] [[flesh]] [[drift]] [[steel]] [[escap]] [[use]] [[chem]] [[cris]]
+[[water]] [[pur|purity]] [[confess]] [[body]] [[contradict]][[function]] [[fail]] [[fatigue]] [[deep]] [[bitter]] [[delay]] [[flesh]] [[drift]] [[steel]] [[escap|escape]] [[use]] [[chem|chemical]] [[cris|crisis]]
 
 #archive 

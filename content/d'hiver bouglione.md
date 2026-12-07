@@ -2,6 +2,6 @@
 
 This 2025 series captures a historic Parisian circus repurposed as a commercial venue, examining the tension between collective memory and capitalist transformation. Figures are framed against faded grandeur, highlighting isolation, temporality, and the commodification of cultural space. Paris, France, 2025.
 
-[[commodi]] [[commerc]] [[collective]] [[wonder]] 
+[[commodi|commodity]] [[commerc|commerce]] [[collective]] [[wonder]] 
 
 #archive 

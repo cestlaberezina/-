@@ -1,3 +1,6 @@
+---
+title: resonance
+---
 co-[[experience]]
 
 - is a [[phenomen|phenomenon]] in which an acoustic [[system]] amplifies [[sound]] [[wave|waves]] whose frequency matches one of its own [[natur|natural]] frequencies of vibration

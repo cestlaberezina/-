@@ -1,4 +1,4 @@
 - [[give]]
-- [[receiv]]
+- [[receiv|receive]]
 - [[take]]
-- [[dedicat]]
+- [[dedicat|dedication]]

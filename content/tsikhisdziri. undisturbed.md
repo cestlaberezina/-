@@ -2,6 +2,6 @@
 
 This series depicts the human body in Tsikhisdziri, Georgia, engaging with the coastal landscape before large-scale commercial development. The work explores the relationship between presence and place, emphasizing coexistence over occupation. Tsikhisdziri, Adjara, Georgia, 2021.
 
-[[consum]] [[capital]] [[environment]] [[commerc]] [[intim]] [[disturb]]
+[[consum|consumption]] [[capital]] [[environment]] [[commerc|commerce]] [[intim|intimacy]] [[disturb]]
 
 #archive 

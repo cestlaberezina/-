@@ -1,1 +1,4 @@
-[[cataly]]
+---
+title: mediation
+---
+[[cataly|catalyst]]

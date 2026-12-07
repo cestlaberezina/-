@@ -1,1 +1,1 @@
-[[space]] [[water]] [[psychoanalysis]] [[poet]] [[word]] [[imaginati]]
+[[space]] [[water]] [[psychoanalysis]] [[poet]] [[word]] [[imaginati|imagination]]

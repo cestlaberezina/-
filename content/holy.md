@@ -1,1 +1,1 @@
-[[chamber music]] [[bliss]] [[min]]
+[[chamber music]] [[bliss]] [[min|minimalism]]

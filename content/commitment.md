@@ -1,4 +1,4 @@
-[[serv]]
+[[serv|serve]]
 [[secure base]]
 [[attachment]]
 [[dependence]]

@@ -1,1 +1,4 @@
-everything that is [[discours|discoursive]] 
+---
+title: politics
+---
+everything that is [[discours|discursive]] 

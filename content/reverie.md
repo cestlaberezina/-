@@ -18,4 +18,4 @@ sacralizes its [[object]] -- "from the familiar and [[beloved]] to the [[sacred]
 >- the motto of the dream in the [[fem|feminine]] principle. It is in the dream that we can find the basic elements of the philosophy of [[rest]]
 >- some [[mean|meaningful]] [[word]] in its own [[essence]] was taken to dream
 
-[[essence]] of [[imaginati]], [[child|childhood]]
+[[essence]] of [[imaginati|imagination]], [[child|childhood]]

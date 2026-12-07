@@ -6,8 +6,8 @@
 - [[exchange]]
 - a [[shared]] [[space]]
 - [[cobeing]]
-- [[cataly]]
+- [[cataly|catalyst]]
 - [[the real]]
 - [[essence|essential]]
 - [[internal]] as an option
-- [[resonan]]
+- [[resonan|resonance]]

@@ -1,1 +1,1 @@
-[[delir]]
+[[delir|delirium]]

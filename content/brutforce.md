@@ -1,1 +1,1 @@
-[[tyranny]] [[masc]] [[oppression]] 
+[[tyranny]] [[masc|masculine]] [[oppression]] 

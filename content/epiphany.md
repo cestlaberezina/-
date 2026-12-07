@@ -1,1 +1,1 @@
-[[divin]], [[reveal]]
+[[divin|divine]], [[reveal]]

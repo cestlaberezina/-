@@ -1,1 +1,1 @@
-[[masc]]
+[[masc|masculine]]

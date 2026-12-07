@@ -1,1 +1,1 @@
-[[mother]] [[natur]]
+[[mother]] [[natur|nature]]

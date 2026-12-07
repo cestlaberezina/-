@@ -1,1 +1,1 @@
-[[machine]] [[instrument]] [[utilit]]
+[[machine]] [[instrument]] [[utilit|utility]]

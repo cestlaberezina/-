@@ -1,3 +1,6 @@
+---
+title: phenomenon
+---
 an [[experience]] that is [[observ|observed]] to [[exist]] or [[happenning]] especially one whose [[cause]] or explanation is in [[question]]
 
 phenomenological [[resonan|resonance]] as a [[method]], [[reverie|reverieing]] observation

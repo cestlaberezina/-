@@ -1,2 +1,2 @@
 [[circuit]], surround, enclose, and circumstances
-[[natur]] as a [[context]], [[deep ecology]]
+[[natur|nature]] as a [[context]], [[deep ecology]]

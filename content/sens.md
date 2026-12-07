@@ -1,4 +1,7 @@
+---
+title: sense
+---
 - [[felt sense]]
 - [[stadium]]
-- [[punctu]]
+- [[punctu|punctum]]
 - 

@@ -1,1 +1,4 @@
-[[natur]] x [[bliss]]
+---
+title: divine
+---
+[[natur|nature]] x [[bliss]]

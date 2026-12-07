@@ -1,4 +1,4 @@
-- [[merg]]
+- [[merg|merge]]
 - [[flux]]
-- [[juxtapos]]
+- [[juxtapos|juxtaposition]]
 - 

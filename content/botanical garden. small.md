@@ -2,6 +2,6 @@
 
 This series explores the relationship between human presence and the cultivated yet untamed landscape of the Tbilisi Botanical Garden. Body is positioned within paths and trees, highlighting the limits of human control and dominance over nature. Tbilisi, Georgia, 2021.
 
-[[awe]] [[control]] [[curat]] [[domestic]] 
+[[awe]] [[control]] [[curat|curation]] [[domestic]] 
 
 #archive 

@@ -1,1 +1,1 @@
-[[suppress]] [[control]] [[tyranny]] [[power]] [[masochism]] [[serv]] [[obey]] 
+[[suppress]] [[control]] [[tyranny]] [[power]] [[masochism]] [[serv|serve]] [[obey]] 

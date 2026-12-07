@@ -1,3 +1,6 @@
+---
+title: imagination
+---
 extraordinary mental productivity [[bachelard]]
 [[wonder]]
 

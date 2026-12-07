@@ -6,6 +6,6 @@
 
 Three studio series explore feminine sexuality and identity within motherhood and social grammar of care. They move from color and texture to ropes and suggestion, ending in sparse black-and-white spaces focused on solitary reflection. Saint-Petersburg, 2024
 
-[[trace]] [[fem]] [[pass]] [[sex]] [[fold]] [[practic]] [[mother]] [[care]] [[red]] [[press]] [[blue]] [[role]] [[ambiguity]] [[rope]] [[control]] [[pleasure]] [[focus]] [[surface]] [[limbo]] [[self]] [[women]]
+[[trace]] [[fem|feminine]] [[pass]] [[sex]] [[fold]] [[practic|practice]] [[mother]] [[care]] [[red]] [[press]] [[blue]] [[role]] [[ambiguity]] [[rope]] [[control]] [[pleasure]] [[focus]] [[surface]] [[limbo]] [[self]] [[women]]
 
 #archive 

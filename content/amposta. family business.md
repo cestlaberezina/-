@@ -2,6 +2,6 @@
 
 This series, shot in Amposta, Spain, depicts a musician working in his home studio, located in a former family-run signage factory. The work explores inheritance, creative autonomy, and the dialogue between past industrial legacy and present artistic practice. Amposta, Spain, 2025.
 
-[[identit]] [[matur]] [[sound]] [[machine]] [[self]] 
+[[identit|identity]] [[matur|maturity]] [[sound]] [[machine]] [[self]] 
 
 #archive 

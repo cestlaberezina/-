@@ -1,1 +1,1 @@
-[[god]] [[belief]] [[serv]] [[movement]] 
+[[god]] [[belief]] [[serv|serve]] [[movement]] 

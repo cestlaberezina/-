@@ -1,3 +1,6 @@
+---
+title: updates
+---
 2025/02/12 -- [[archive|archives]] 25 updated, [[photography]] page updated
 2025/27/11 -- restructured ([[bio]], [[cv]], home page)
 2025/04/09 -- [[archive|archives]] 25 added

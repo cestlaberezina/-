@@ -1,1 +1,4 @@
+---
+title: race
+---
 [[fascism]]

@@ -2,6 +2,6 @@
 
 Tbilisi — a food space becomes a site of art, activism, and ecological practice, linking creative expression with community, environment, and urgent social concerns. Functional and aesthetic interventions integrate local organizations, recycling, composting, and food redistribution, merging production with responsibility. Tbilisi, 2022. 
 
-[[deep ecology]] [[commu]] [[space]] [[urban]] [[permacultur]] [[compost]] [[recycl]] [[war]] 
+[[deep ecology]] [[commu|community]] [[space]] [[urban]] [[permacultur|permaculture]] [[compost]] [[recycl|recycling]] [[war]] 
 
 #archive

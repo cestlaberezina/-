@@ -1,1 +1,1 @@
-[[theatre]] [[search]] [[happenning]] [[movement]] [[horizontal]] [[politic]] 
+[[theatre]] [[search]] [[happenning]] [[movement]] [[horizontal]] [[politic|politics]] 
