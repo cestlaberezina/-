@@ -1,4 +1,4 @@
-sets the [[architectur]] of the [[space]] 
+sets the [[architectur|architecture]] of the [[space]] 
 - [[resist]]
 - [[drive]]
 - is a [[stasis]] of [[dynamic|dynamics]]

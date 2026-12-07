@@ -8,4 +8,4 @@ everything [[tender]] and [[embrac|embracing]]
 >woman is a creature that is [[ideal|idealized]] and wants to be idealized. in anima lies the universal principle of idealization, the very principle of **[[reverie]] of [[exist]]**, dreams of being, striving for calm and tranquility and, consequently, for the continuation of being ([[selfpreservation]]).
 >bauchelard
 
->woman is the [[ideal]] of [[human]] [[natur]] and “such an ideal that man places before himself as his [[other]]-[[being]] ([[foreign body]]), he feminizes this ideal, because woman is a being sensitive ([[feel]]) to [[change]] ([[dynamic]]), and that is why almost all allegories, both in [[language]] and in iconography, are women.” [[beauvoir]] 
+>woman is the [[ideal]] of [[human]] [[natur|nature]] and “such an ideal that man places before himself as his [[other]]-[[being]] ([[foreign body]]), he feminizes this ideal, because woman is a being sensitive ([[feel]]) to [[change]] ([[dynamic]]), and that is why almost all allegories, both in [[language]] and in iconography, are women.” [[beauvoir]] 

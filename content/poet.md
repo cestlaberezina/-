@@ -1,6 +1,6 @@
 [[natur|natural]] [[reverie]] [[bachelard]]
 the [[work]] of desocializing ([[social]]) [[mundane]] [[language]]
-poetics of [[reverie]] must give [[flesh]] ([[embod]]) an any [[ideal|idealized]] dreams
+poetics of [[reverie]] must give [[flesh]] ([[embod|embody]]) an any [[ideal|idealized]] dreams
 >the function of the [[unreal]] finds its worthy application in consistent [[ideal|idealization]], in an idealized [[life]] that [[preserve|preserves]] [[warm|warmth]] in the [[heart]], in an idealization **that gives life [[real]] [[dynamic|dynamism]]**
 
 >the poetic [[image]], which manifests itself as a new form of [[exist]] of [[language]], cannot be compared, following the well-known ([[psychoanalysis]]) [[metaphor]], with a valve that serves to [[release]] repressed [[instinct|instincts]]
@@ -14,7 +14,7 @@ poetics of [[reverie]] must give [[flesh]] ([[embod]]) an any [[ideal|idealized]
 poetic [[act|action]] is a [[real|realization]]
 >even if the [[act|action]] that follows it, should follow it, or should have followed it, is postponed, suspended, the act of our [[conscious|consciousness]] possesses the full fulness of positivity
 
->the poetic [[image]] [[become|becomes]] a manifestation of the [[singularity]], [[discovery|discoverying]] its [[world]] - the world where it would like to live, where it deserves to live
+>the poetic [[image]] [[become|becomes]] a manifestation of the [[singularity]], [[discovery|discovering]] its [[world]] - the world where it would like to live, where it deserves to live
 
 >the noun has now reached a [[tone]], a [[dense|density]] of [[exist]]
 
@@ -22,6 +22,6 @@ poetic [[act|action]] is a [[real|realization]]
 
 >the psychology of deep-seated impulses [[psychoanalysis]] should not overload the psychology of man in his immediate and [[moment|momentary]] manifestation, man [[real|realizing]] himself in his [[speech]], living in his speech. whatever the distant origins of poetic dreams, they are born from the living energy of [[language]]
 
->to [[rest]] in the very [[heart]] of the **[[word]]**, to [[penetrat]] into the very [[core]], the [[cell]] of the word, to feel that the word is the grain of [[life]], that it is the dawn that is breaking [[practic]]
+>to [[rest]] in the very [[heart]] of the **[[word]]**, to [[penetrat|penetrate]] into the very [[core]], the [[cell]] of the word, to feel that the word is the grain of [[life]], that it is the dawn that is breaking [[practic|practice]]
 
 >[[listen|listening]] to some [[word|words]], like a [[child]] listening to the [[sea]], putting his [[ear]] to the [[shell]]

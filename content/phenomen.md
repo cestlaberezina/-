@@ -1,6 +1,6 @@
 an [[experience]] that is [[observ|observed]] to [[exist]] or [[happenning]] especially one whose [[cause]] or explanation is in [[question]]
 
-phenomenological [[resonan]] as a [[method]], [[reverie|reverieing]] observation
+phenomenological [[resonan|resonance]] as a [[method]], [[reverie|reverieing]] observation
 >the [[sincer|sincerity]] of the phenomenologist must become a method
 
 

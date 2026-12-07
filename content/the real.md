@@ -7,6 +7,6 @@
 - [[represent|represents]] what [[resist|resists]] integration into [[the imaginary]] and [[the symbolic]] orders
 - [[deterritorialization]]
 - manifesting as a [[gap]] in the [[experience]]
-- an [[extrem]] [[degree]] of getting close to so called [[reality]]
+- an [[extrem|extreme]] [[degree]] of getting close to so called [[reality]]
 
 [[lacan]]

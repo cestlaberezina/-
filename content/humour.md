@@ -5,7 +5,7 @@ what
 - [[laugh|laughter]] is an expedition of an [[ambiguity]] [[ambivalence]] [[feel|feeling]]
 - [[celebrat|celebration]]
 - a range of [[interpret|interprets]] and a [[play]] of [[significa|significations]] for the [[viewer]]
-- [[happy]] [[commodi]] [[fetish|fetishism]] of [[bourgeois]] [[social]] order -- [[erotic]]/[[consum|consumerist]] [[desire]]
+- [[happy]] [[commodi|commodity]] [[fetish|fetishism]] of [[bourgeois]] [[social]] order -- [[erotic]]/[[consum|consumerist]] [[desire]]
 
 >doisneau: “humour is a form of [[modest|modesty]], a way of not describing [[thing|things]], of [[touch|touching]] on them [[delica|delicately]] with a wink… it seems as though it hasn’t been mentioned yet the thing has been said all the time”
 
@@ -26,12 +26,12 @@ how
 - [[enjoy|enjoyably]] [[incongruous]]
 - picaresque [[adventure|adventures]]
 - [[thing|things]] [[behave|behaving]] like [[person|persons]]
-- “[[acting out]] of the [[psychoanalysis|psychoanalytic]] notion of [[fem|femininity]] as [[masquerade]] that is a representation of a [[masc]] [[desire]]” sherman
-- [[trembl|trembling]] around the [[edg|edges]] of that [[identit]]
+- “[[acting out]] of the [[psychoanalysis|psychoanalytic]] notion of [[fem|femininity]] as [[masquerade]] that is a representation of a [[masc|masculine]] [[desire]]” sherman
+- [[trembl|trembling]] around the [[edg|edges]] of that [[identit|identity]]
 - the [[void]] stares back? [[mirror]] of the [[viewer|viewers]] [[desire]]
 - history/herstory
 - [[left]] wing [[laugh|laughter]], [[cathar|cathartic]] formula of laughter through [[tear|tears]] and [[suffer|suffering]] -- “humor can help you see things in a lighter vein even when talking about difficult issues “ wurm
-- transient [[natur]] of [[mortal]] [[life]]
+- transient [[natur|nature]] of [[mortal]] [[life]]
 - “superior revolt of the mind” breton “total insubordination”; Dalí's work provides a marvellous example of how 'humour, refutation of reality the grandiose affirmation of the [[pleasure principle]]' combine to produce [[delir|delirious]] and [[hysteric|hysterical]] results
 - gimmicky, deranged images that were 'based on the [[interpret|interpretive]] and critical [[associat|association]] of [[delir|delirious]] [[phenomen|phenomena]]'
 - absurd dislocation

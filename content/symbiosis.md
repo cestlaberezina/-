@@ -1,7 +1,7 @@
 [[biology]]: [[mutual]], [[commensal]], [[amensal]], [[parasitic]]. obligatory\facultative; the living together ([[cobeing]] of unlike organisms)
-[[hero|heroism]] of [[pur]] [[love]]: mutual idealization of two truly loving beings = [[poet]] of [[ideal|idealizing]] [[psyche]], [[exaltation]] = [[perfect moment]]? = [[mortido]] x [[libido]] = [[limerance]] 
+[[hero|heroism]] of [[pur|pure]] [[love]]: mutual idealization of two truly loving beings = [[poet]] of [[ideal|idealizing]] [[psyche]], [[exaltation]] = [[perfect moment]]? = [[mortido]] x [[libido]] = [[limerance]] 
 
-[[fem]] (anima) x [[masc]] (animus) = some kind of [[substan|substantial]] [[mystery]] (alchemy) = [[diсhotomy]] that opens up possibilities for more complex and sophisticated psychological research than the strict [[biology]] opposition of male and female could allow. 
+[[fem|feminine]] (anima) x [[masc|masculine]] (animus) = some kind of [[substan|substantial]] [[mystery]] (alchemy) = [[diсhotomy]] that opens up possibilities for more complex and sophisticated psychological research than the strict [[biology]] opposition of male and female could allow. 
 
 >- **i am [[lonesome]], therefore there are four of us.** -- [[the imaginary]] -- the [[paradox]] of our four-[[polarity|polarize]] [[ficciones]] 
 >- for a [[split]] being, which it becomes in communication with its [[double]], [[dialogue]] is not enough. we cannot avoid a double dialogue, a "[[quadrilogue]]"

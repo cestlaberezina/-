@@ -1,6 +1,6 @@
 the kind of [[relationship]] developed by [[martin buber]]: the [[other]] is not seen as a unique [[being]] but rather as an [[object]], a [[thing]], an [[instrument]] to an end or an [[entity]] to be quantified and evaluated
 
-- is [[utilit]], focused on functionality, [[control]], and manipulation
+- is [[utilit|utilitarian]], focused on functionality, [[control]], and manipulation
 - the [[other]] is not seen as a unique [[being]] but rather as an [[instrument]] to an end or an [[entity]] to be quantified and evaluated
 - detached
 - [[framework]]

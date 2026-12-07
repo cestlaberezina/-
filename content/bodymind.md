@@ -1,3 +1,3 @@
 - [[subject]] is inseparable from their [[experience]]
-- [[somatics|somaticss]] and [[poet]]
+- [[somatics|somatics]] and [[poet]]
 - 

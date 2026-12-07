@@ -1,6 +1,6 @@
 co-[[experience]]
 
-- is a [[phenomen]] in which an acoustic [[system]] amplifies [[sound]] [[wave|waves]] whose frequency matches one of its own [[natur|natural]] frequencies of vibration
+- is a [[phenomen|phenomenon]] in which an acoustic [[system]] amplifies [[sound]] [[wave|waves]] whose frequency matches one of its own [[natur|natural]] frequencies of vibration
 - [[grotowski]] [[theatre]]
 - [[consonance]] [[dissonance]] -- often is [[subject|subjective]], [[convention|conventional]], cultural, and style or period [[dependence]] [[environment]]
 
