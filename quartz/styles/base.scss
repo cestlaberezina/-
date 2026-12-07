@@ -63,6 +63,11 @@ section {
     fill: $inkSolid;
   }
 
+  // list markers inherit the transparent colour of clipped text and vanish
+  li::marker {
+    color: $inkSolid;
+  }
+
   a {
     @include gradientInk($linkInk);
 

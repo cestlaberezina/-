@@ -1,3 +1,18 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+
+// home: the line right after the picture is its caption, set close under it
+body[data-slug="index"] article {
+  & > p:has(> img:only-child) {
+    margin-bottom: 0;
+
+    & > img {
+      display: block;
+    }
+  }
+
+  & > p:has(> img:only-child) + p {
+    margin-top: 0.3rem;
+  }
+}

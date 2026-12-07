@@ -1,30 +1,24 @@
 ---
 title: désarticulé
 ---
-2025–ongoing
+**alienation, uncannyness, asymbolia, invisibility, exile, estrangement, transposition**
 
-pt i. work-in-progress show. L'atelier des artistes en exil, Paris, 19–20 September 2026, Journées européennes du patrimoine. With the support of the Institut français (programme of support for Russian artists in exile, 2025) and L'atelier des artistes en exil.
+*Désarticulé* begins in my female, neurodivergent, foreign, excessive body and treats that foreignness not as my story but as the seam where any subject comes apart: "the other of death, the other of woman, the other of uncontrollable drive"[^1]. I want Others to feel that seam loosen for one breath. I hope it can contaminate them with desire to care for the aliens they are to themselves and each other, dust away the truths that were coded over by civilization, governments, positivist science, patriarchy, nationalism, capitalism, you name it. To "render each other capable".[^2]
 
-![désarticulé, exhibition view, L'atelier des artistes en exil, 2026](./files/desarticule/aae-2026-01.jpg)
+The not-quite-fitting body, already on the wrong side of some border, met gently, by flooding. Melancholy is the tide it all comes in on, the colour an affect turns in when it is finally being integrated. In the room it stops being a metaphor and becomes pigment (blue, cyanotype).
 
-cyanotypes on silk, hung as veils to walk between; photographic series with Others, printed on paper and tracing paper; site-specific performance and moving image, in video projections and on screens; an archive in three projections; a soundscape; autoethnographic texts, phenomenological analyses and theoretical texts; a live noise performance.
+Domaines: site-specific performance, artistic research, photography as residue, in-depth interview and phenomenological analysis, forensic autobiography, speculative and autoethnographical writing.
 
-![exhibition view](./files/desarticule/aae-2026-02.jpg)
+<video controls playsinline preload="metadata" poster="https://cestlaberezina.github.io/-/files/desarticule/wip-show-2026-poster.jpg" src="./files/desarticule/wip-show-2026.mp4"></video>
 
-![exhibition view](./files/desarticule/aae-2026-03.jpg)
+[![désarticulé, portfolio: pt i. work-in-progress show](./files/desarticule/portfolio-1-wip-show.jpg)](./files/desarticule/portfolio-1-wip-show.jpg)
 
-![exhibition view](./files/desarticule/aae-2026-04.jpg)
+[![désarticulé, portfolio: pt ii. conceptual framework](./files/desarticule/portfolio-2-conceptual-framework.jpg)](./files/desarticule/portfolio-2-conceptual-framework.jpg)
 
-![exhibition view](./files/desarticule/aae-2026-05.jpg)
-
-Désarticulé, developed since 2025, is an artistic research project about estrangement: the body out of place and its struggle to articulate the facts and the experience of existence. Herself in exile since 2020, Berezina takes foreignness as a ground, the space out of joint where every self dis-articulates, the slow coming-apart at the seams, after Kristeva and Nancy. The core question: what becomes of a body, or of a place, once it ceases to be inserted into a functional, economic or socially recognized system? She goes out and speculates somatically: she spends time with a territory, be it a place or a body, and witnesses it through the camera. The project is fundamentally experiential. Geographically, it has moved between three surfaces: Paris, an urban space already inhabited by exile; the studio, where authentic movement (in the lineage of Mary Starks Whitehouse and Janet Adler) opens the body of the Other as an exiled territory, to be witnessed rather than interpreted; and Wimereux, on the northern French coast, where the shoreline keeps eroding and bodies cross the border at night. Texts run alongside the body work: writing as the passage from affect to effect; with archival, metaphorical images they form a hybrid material moving toward a book. The first chapters were shown at L'atelier des artistes en exil in Paris on 19 and 20 September 2026, with the support of the Institut français: photography, moving image, cyanotypes on silk, site-specific performance, sound and autoethnographic texts. Since then Berezina has lived in La Réunion, home port of the Marion Dufresne. The next chapter, **mal de terre**, takes the same questions to the Terres australes françaises: islands that kept their plants and birds by staying far from any mainland, and now defend themselves against every arrival, down to the dust on a visitor's clothes. By holding what remains outside the frame, the project proposes a method of engaging with what is non-symbolised, marginal, structurally invisible: a contribution to artistic research, critical spatial practices and visual epistemology.
-
-![exhibition view](./files/desarticule/aae-2026-06.jpg)
-
-![exhibition view](./files/desarticule/aae-2026-07.jpg)
-
-![exhibition view](./files/desarticule/aae-2026-08.jpg)
-
-Concept, direction, research, photography, moving image, cyanotypes and texts: Pauline Pelagia Berezina. Soundscape: Pierluigi Scarpantonio. Live performance: Mortall Kombat, 19 September. Participants appear unnamed, by their own choice. Exhibition views: Pauline Pelagia Berezina and Anoche X.
+[![désarticulé, portfolio: pt iii. working materials](./files/desarticule/portfolio-3-working-materials.jpg)](./files/desarticule/portfolio-3-working-materials.jpg)
 
 more in the [portfolio](./files/Pauline_Pelagia_Berezina_portfolio.pdf)
+
+[^1]: Julia Kristeva, *Strangers to Ourselves*, trans. Leon S. Roudiez (New York: Columbia University Press, 1991; repr. 2023)
+
+[^2]: Donna J. Haraway, *Staying with the Trouble: Making Kin in the Chthulucene* (Durham, NC: Duke University Press, 2016); the phrase “rendering each other capable” is Haraway’s, after Vinciane Despret.
