@@ -17,6 +17,7 @@ export const sharedPageComponents: SharedLayout = {
       contact: "https://cestlaberezina.github.io/-/contacts",
       "upd 27.11": "https://cestlaberezina.github.io/-/upd",
     },
+    legal: "pauline pelagia berezina · artiste-auteure · siren 108 192 824",
   }),
   left: [],
   right: [],

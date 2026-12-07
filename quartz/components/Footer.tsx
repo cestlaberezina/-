@@ -5,6 +5,7 @@ import { i18n } from "../i18n"
 
 interface Options {
   links: Record<string, string>
+  legal?: string
 }
 
 export default ((opts?: Options) => {
@@ -23,6 +24,7 @@ export default ((opts?: Options) => {
             </li>
           ))}
         </ul>
+        {opts?.legal && <p class="legal">{opts.legal}</p>}
       </footer>
     )
   }
