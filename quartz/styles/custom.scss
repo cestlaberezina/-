@@ -2,22 +2,73 @@
 
 // put your custom CSS here!
 
-// home: the line right after the picture is its caption, set close under it
-body[data-slug="index"] article {
-  & > p:has(> img:only-child) {
-    margin-bottom: 0;
+// home: the picture sits flush on its caption line
+body[data-slug="index"] article > p:has(> img:only-child) {
+  margin-bottom: 0;
 
-    & > img {
-      display: block;
-    }
+  & > img {
+    display: block;
   }
+}
 
-  & > p:has(> img:only-child) + p {
-    margin-top: 0.3rem;
-  }
+// captions: the line right after the home picture, and after the portfolio row
+body[data-slug="index"] article > p:has(> img:only-child) + p,
+article .pf-row + p {
+  margin-top: 0.3rem;
+  font-size: 1.05rem;
+  line-height: 1.45rem;
 }
 
 // real bold for the few places that need it; **text** keeps the garden's pale emphasis
 article b {
   font-weight: 700;
+}
+
+// désarticulé: keyword line small enough to stay on one line
+article p.keywords {
+  font-size: min(1.15rem, 2.8vw);
+  line-height: 1.6;
+}
+
+// désarticulé: portfolio pages side by side, each opens full size on click
+article .pf-row {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 1.5rem;
+
+  & > a {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0;
+  }
+
+  & img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+// désarticulé: notes and bibliography in small type
+article .notes,
+article .biblio {
+  margin-top: 2rem;
+
+  & p {
+    font-size: 0.95rem;
+    line-height: 1.35rem;
+    margin: 0.35rem 0;
+  }
+}
+
+article .biblio {
+  & p:not(.biblio-head) {
+    padding-left: 1.2rem;
+    text-indent: -1.2rem;
+  }
+
+  & .biblio-head {
+    margin-top: 1.4rem;
+    font-weight: 700;
+  }
 }
