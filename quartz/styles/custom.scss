@@ -74,6 +74,8 @@ article .biblio {
 article .biblio {
   // one line per work; the full reference shows on hover (title attribute)
   & p:not(.biblio-head) {
+    margin: 0;
+    line-height: 1.25;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;

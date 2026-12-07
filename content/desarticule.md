@@ -13,6 +13,11 @@ the not-quite-fitting body, already on the wrong side of some [[border]], met ge
 
 domaines: [[site-specific]] performance, artistic research, photography as [[residu|residue]], [[in-depth|in-depth interview]] and [[phenomen|phenomenological analysis]], [[forensic autobiography]], [[speculat|speculative]] and [[autoethnograph|autoethnographical writing]].
 
+<div class="notes">
+<p id="fn-1"><a href="#ref-1">1</a> Julia Kristeva, <i>Strangers to Ourselves</i>, trans. Leon S. Roudiez (New York: Columbia University Press, 1991; repr. 2023)</p>
+<p id="fn-2"><a href="#ref-2">2</a> Donna J. Haraway, <i>Staying with the Trouble: Making Kin in the Chthulucene</i> (Durham, NC: Duke University Press, 2016); the phrase “rendering each other capable” is Haraway’s, after Vinciane Despret.</p>
+</div>
+
 <video controls playsinline preload="metadata" poster="https://cestlaberezina.github.io/-/files/desarticule/wip-show-2026-poster.jpg" src="./files/desarticule/wip-show-2026.mp4"></video>
 
 work-in-progress show at the atelier des artistes en exil, paris, september 2026, documentation
@@ -24,11 +29,6 @@ work-in-progress show at the atelier des artistes en exil, paris, september 2026
 </div>
 
 from the [portfolio](./files/Pauline_Pelagia_Berezina_portfolio.pdf)
-
-<div class="notes">
-<p id="fn-1"><a href="#ref-1">1</a> Julia Kristeva, <i>Strangers to Ourselves</i>, trans. Leon S. Roudiez (New York: Columbia University Press, 1991; repr. 2023)</p>
-<p id="fn-2"><a href="#ref-2">2</a> Donna J. Haraway, <i>Staying with the Trouble: Making Kin in the Chthulucene</i> (Durham, NC: Duke University Press, 2016); the phrase “rendering each other capable” is Haraway’s, after Vinciane Despret.</p>
-</div>
 
 <div class="biblio">
 <p class="biblio-head">works cited</p>
