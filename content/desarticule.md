@@ -1,7 +1,7 @@
 ---
 title: désarticulé
 ---
-**alienation, uncannyness, asymbolia, invisibility, exile, estrangement, transposition**
+<b>alienation, uncannyness, asymbolia, invisibility, exile, estrangement, transposition</b>
 
 *Désarticulé* begins in my female, neurodivergent, foreign, excessive body and treats that foreignness not as my story but as the seam where any subject comes apart: "the other of death, the other of woman, the other of uncontrollable drive"[^1]. I want Others to feel that seam loosen for one breath. I hope it can contaminate them with desire to care for the aliens they are to themselves and each other, dust away the truths that were coded over by civilization, governments, positivist science, patriarchy, nationalism, capitalism, you name it. To "render each other capable".[^2]
 

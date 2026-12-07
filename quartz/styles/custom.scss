@@ -16,3 +16,8 @@ body[data-slug="index"] article {
     margin-top: 0.3rem;
   }
 }
+
+// real bold for the few places that need it; **text** keeps the garden's pale emphasis
+article b {
+  font-weight: 700;
+}
