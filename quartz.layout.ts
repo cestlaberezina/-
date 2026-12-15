@@ -16,7 +16,7 @@ export const sharedPageComponents: SharedLayout = {
       archive: "https://cestlaberezina.github.io/-/archive",
       contact: "https://cestlaberezina.github.io/-/contacts",
     },
-    legal: "pauline pelagia berezina · artiste-auteure · siret 108 192 824 00010 · la réunion",
+    legal: "pauline pelagia berezina · artiste-auteure · siret 108 192 824 00028 · la réunion",
   }),
   left: [],
   right: [],
